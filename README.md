@@ -11,11 +11,11 @@
 
 <script>
   window.wxOConfiguration = {
-    orchestrationID: "20240118-0605-3686-404d-0e3a6c070ecf_20250702-1413-2551-4053-592160ca5f13",
-    hostURL: "https://dl.watson-orchestrate.ibm.com",
+    orchestrationID: "20261023-1336-0459-7078-f639d4c0e685_20261026-1034-0208-4082-17eddea516c7",
+    hostURL: "https://eu-central-1.dl.watson-orchestrate.ibm.com",
     rootElementID: "root",
     chatOptions: {
-        agentId: "73c41c29-34cf-4a26-baa5-96b2e534a029", 
+        agentId: "fc4b0699-e807-4efa-94be-22fcfa6c1e92", 
     }
   };
   setTimeout(function () {
