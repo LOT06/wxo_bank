@@ -9,7 +9,7 @@
 
 </head>
 
-script>
+<script>
   window.wxOConfiguration = {
     orchestrationID: "20261023-1336-0459-7078-f639d4c0e685_20261026-1034-0208-4082-17eddea516c7",
     hostURL: "https://eu-central-1.dl.watson-orchestrate.ibm.com",
